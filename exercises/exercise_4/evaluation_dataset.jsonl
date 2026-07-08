@@ -1,0 +1,40 @@
+{"question":"Qui a réalisé le film Suspiria ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti The Thing ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de The Descent ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Quels acteurs jouent dans Scream ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"Recommande-moi un film similaire à Alien.","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Qui a réalisé Grave ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de Ring ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti Carrie ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Qui joue dans Candyman ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"Peux-tu me recommander un film proche de REC ?","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Qui a réalisé Halloween ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de Misery ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Quels sont les acteurs principaux de The Fly ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti Hellraiser ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Recommande-moi un film ressemblant à It Follows.","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Qui a réalisé The Babadook ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de Martyrs ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Qui joue dans Train to Busan ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti Nosferatu ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Peux-tu me recommander un film proche de The Witch ?","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Who directed Hereditary?","expected_topic":"director","expected_language":"en","expected_source":true}
+{"question":"What is the synopsis of The Lighthouse?","expected_topic":"synopsis","expected_language":"en","expected_source":true}
+{"question":"Who stars in The Conjuring?","expected_topic":"cast","expected_language":"en","expected_source":true}
+{"question":"When was Evil Dead released?","expected_topic":"release_year","expected_language":"en","expected_source":true}
+{"question":"Recommend a movie similar to Midsommar.","expected_topic":"recommendation","expected_language":"en","expected_source":true}
+{"question":"Qui a réalisé Les Autres ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de Esther ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Qui joue dans L'Orphelinat ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti Le Projet Blair Witch ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Peux-tu recommander un film similaire à Morse ?","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Qui a réalisé La Cabane dans les bois ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de 28 jours plus tard ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Qui joue dans Sans un bruit ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti Massacre à la tronçonneuse ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Recommande-moi un film proche de Hostel.","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
+{"question":"Qui a réalisé Paranormal Activity ?","expected_topic":"director","expected_language":"fr","expected_source":true}
+{"question":"Quel est le synopsis de Laisse-moi entrer ?","expected_topic":"synopsis","expected_language":"fr","expected_source":true}
+{"question":"Qui joue dans Insidious ?","expected_topic":"cast","expected_language":"fr","expected_source":true}
+{"question":"En quelle année est sorti The Ring ?","expected_topic":"release_year","expected_language":"fr","expected_source":true}
+{"question":"Peux-tu recommander un film similaire à Get Out ?","expected_topic":"recommendation","expected_language":"fr","expected_source":true}
